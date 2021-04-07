@@ -1,5 +1,3 @@
-## Functions
-
 ### lexicon_init
 `lexicon_init([default_locale], [default_replace_chr])`
 
