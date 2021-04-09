@@ -18,7 +18,7 @@ lexicon_init("en-US", "$t");
 
 ### lexicon_text
 
-The bread and butter of the main system. Takes a text pointer, such as `text.introduction1`, `text_introduction1`, `textIntroduction1` or any kind of flavour. So long as it's a string, it works.
+The bread and butter of the main system. Takes a text pointer (a string), such as `text.introduction1`, `text_introduction1`, `textIntroduction1` or any kind of flavour. So long as it's a string, it works.
 Returns either the text pointer or the string from the set localization.
 
 The additional optional arguments replace `%s` with each and every subsequent argument. i.e.
