@@ -1,4 +1,4 @@
-### lexicon_init
+### `lexicon_init`
 `lexicon_init([default_locale], [default_replace_chr])`
 
 Initalizes Lexicon system. Optionally allows to set the default locale, as well as the default replace character.
@@ -16,7 +16,7 @@ lexicon_init("en-US");
 lexicon_init("en-US", "$t"); 
 ```
 
-### lexicon_set_replace_chr
+### `lexicon_set_replace_chr`
 
 This will set the replace character (default: `%s`) to whatever you desire.
 
@@ -26,7 +26,7 @@ Example:
 lexicon_set_replace_chr("$t");
 ```
 
-### lexicon_get_replace_chr
+### `lexicon_get_replace_chr`
 
 This will get the replace character (default: `%s`).
 
@@ -34,4 +34,13 @@ Example:
 ```gml
 // This will return the replace character.
 var _chr = lexicon_get_replace_chr();
+```
+
+### `lexicon_flush_cache`
+
+This will flush Lexicon's internal cache system.
+
+Example:
+```gml
+lexicon_flush_cache();
 ```
