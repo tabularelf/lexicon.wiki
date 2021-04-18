@@ -1,4 +1,4 @@
-### lexicon_text
+### `lexicon_text`
 
 The bread and butter of the main system. Takes a text pointer (a string), such as `text.introduction1`, `text_introduction1`, `textIntroduction1` or any kind of flavour. So long as it's a string, it works.
 
@@ -24,7 +24,7 @@ lexicon_text("text.introduction1", current_time/1000);
 lexicon_text("text.introduction1", current_time/1000, "This was added in");
 ```
 
-### lexicon_text_array
+### `lexicon_text_array`
 
 The same as `lexicon_text`, but takes in an array for multiple replace characters.
 
@@ -36,7 +36,7 @@ var _array = [current_time/1000, fps, fps_real];
 lexicon_text("text.introduction1", array);
 ```
 
-### lexicon_text_struct
+### `lexicon_text_struct`
 
 A special variation of `lexicon_text`, that uses a struct. It doesn't use the replace characters, but rather follows a very specific format.
 All replace characters are instead variable names. i.e. `{{variable_name}}`
