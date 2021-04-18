@@ -15,11 +15,35 @@ To:
 Example:
 ```gml
 // Returns the specific string/pointer
-lexicon_text("text.introduction1`);
+lexicon_text("text.introduction1");
 
 // Returns the specific string/pointer. Replacing a single entry with `%s`.
-lexicon_text("text.introduction1`, current_time/1000);
+lexicon_text("text.introduction1", current_time/1000);
 
 // Returns the specific string/pointer. Replacing two+ single entry with `%s`.
-lexicon_text("text.introduction1`, current_time/1000, "This was added in");
+lexicon_text("text.introduction1", current_time/1000, "This was added in");
+```
+
+### lexicon_text_array
+
+The same as `lexicon_text`, but takes in an array for multiple replace characters.
+
+Returns: `string` or `text pointer`
+
+```gml
+// Returns the specific string/pointer
+lexicon_text("text.introduction1", array);
+```
+
+### lexicon_text_struct
+
+A special variation of `lexicon_text`, that uses a struct. It doesn't use the replace characters, but rather follows a very specific format.
+All replace characters are instead variable names. i.e. `{{variable_name}}`
+
+Returns: `string` or `text pointer`
+
+```gml
+// Returns the specific string/pointer, with struct modifiers
+var _struct = {playerName: "TabulerElf"};
+lexicon_text_struct("text.introduction1", _struct);
 ```
