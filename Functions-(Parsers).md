@@ -3,7 +3,22 @@ However, more can be added with ease thanks to `lexicon_add_language` and `lexic
 
 Lexicon supports adding json files automatically via `lexicon_add` and `lexicon_add_async` functions.
 
-### lexicon_parse_json
+### `lexicon_add(filename)`
+Parses a json-only file into Lexicon.
+
+**Returns:** `Locale`
+
+### `lexicon_add_async(filename)`
+Parses a json-only file into Lexicon, asynchronously.
+
+**Returns:** `Locale`
+
+### `lexicon_async()`
+Handles all file asynchronous calls.
+
+**Returns:** `none`
+
+### `lexicon_parse_json`
 `lexicon_init(string_or_buffer)`
 
 Returns: `Locale`
@@ -19,7 +34,7 @@ lexicon_parse_json(json_string);
 lexicon_parse_json(json_buffer); 
 ```
 
-### lexicon_parse_csv
+### `lexicon_parse_csv`
 `lexicon_init(string_or_buffer)`
 
 Returns: `Locale`
