@@ -9,17 +9,17 @@ Lexicon includes a couple settings located under `lexicon_settings`.
 ## LEXICON_USE_CACHE
 | Default Option| Purpose|
 | ------------- | ------------- |
-| true| Toggles whether the cache is used. Turning it off may have some performance drops if doing a lot of string replacing. |
+| true| Toggles whether the cache is used at all. |
 
 ## LEXICON_USE_ADVANCE_CACHE
 | Default Option| Purpose|
 | ------------- | ------------- |
-| true| Toggles whether the advance cache is used, spending some extra time to support text pointers with rapid changing elements. Turn this off only if you don't replace much strings |
+| true| Toggles whether the advance cache is used, spending some extra time to support text pointers with rapid changing elements.|
 
-## LEXICON_USE_ADVANCE_CACHE
+## LEXICON_AUTO_GC_CACHE
 | Default Option| Purpose|
 | ------------- | ------------- |
-| true| Toggles whether the advance cache is used, spending some extra time to support various different text pointers. Turn this off only if your strings don't change as much. |
+| true| Toggles whether the cache system auto clears. |
 
 ## LEXICON_CACHE_TIMEOUT
 | Default Option| Purpose|
@@ -29,7 +29,7 @@ Lexicon includes a couple settings located under `lexicon_settings`.
 ## LEXICON_CACHE_THRESHOLD
 | Default Option| Purpose|
 | ------------- | ------------- |
-| 2| Determines how many strings must it replace before it caches it. Note: This only applies to `lexicon_text` and `lexicon_text_array`. `lexicon_struct` always gets cached. |
+| 2| Determines how many strings must it replace before it registers in the cache system. |
 
 ## LEXICON_GC_NEXT_TICK
 | Default Option| Purpose|
