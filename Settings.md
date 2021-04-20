@@ -14,7 +14,7 @@ Lexicon includes a couple settings located under `lexicon_settings`.
 ## LEXICON_USE_ADVANCE_CACHE
 | Default Option| Purpose|
 | ------------- | ------------- |
-| true| Toggles whether the advance cache is used, spending some extra time to support text pointers with rapid changing elements.|
+| true| Toggles whether the advance cache is used, spending some extra time to support rapid changing elements.|
 
 ## LEXICON_AUTO_GC_CACHE
 | Default Option| Purpose|
