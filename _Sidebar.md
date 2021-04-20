@@ -2,6 +2,8 @@ Sidebar
 
 [[Home|https://github.com/tabularelf/lexicon/wiki]]
 ***
+[[FAQ|https://github.com/tabularelf/lexicon/wiki/FAQ]]
+***
 ## Functions
 
 [[General|https://github.com/tabularelf/lexicon/wiki/Functions-(General)]]
