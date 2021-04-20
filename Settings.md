@@ -34,6 +34,8 @@ Only disable this if you're handling the cache manually via `lexicon_flush_cache
 | ------------- | ------------- |
 | 4000| Determines how long the cache system should keep an unused entry (in milliseconds) before it is removed. |
 
+This applies to all entries of `lexicon_text`, `lexicon_array` and `lexicon_text_struct`
+
 ## LEXICON_CACHE_THRESHOLD
 | Default Option| Purpose|
 | ------------- | ------------- |
