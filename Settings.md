@@ -4,7 +4,7 @@ Lexicon includes a couple settings located under `lexicon_settings`.
 ## LEXICON_DEBUG_WARNINGS
 | Default Option| Purpose|
 | ------------- | ------------- |
-| false  | Toggles whether debug messages will be printed to the console or not. |
+| false| Toggles whether debug messages will be printed to the console or not. |
 
 ## LEXICON_USE_CACHE
 | Default Option| Purpose|
