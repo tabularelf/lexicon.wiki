@@ -3,6 +3,7 @@ Sidebar
 [[Home|https://github.com/tabularelf/lexicon/wiki]]
 ***
 [[FAQ|https://github.com/tabularelf/lexicon/wiki/FAQ]]
+
 [[Settings|https://github.com/tabularelf/lexicon/wiki/Settings]]
 ***
 ## Functions
