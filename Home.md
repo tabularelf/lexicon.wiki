@@ -5,11 +5,12 @@ Lexicon is a localization system focused around on simplifying implementation of
 It supports the following:
 
 * Substring Replacement/s. (Replacing `%s` with `Hello World!`)
-* Adding/removing languages through built-in functionality.
-* Supports CSV/JSON parsing. (As well as functions to help easily add more parsers)
+* Substring Replacement/s via [[structs|https://github.com/tabularelf/lexicon/wiki/Functions-(Text)#lexicon_text_struct]]
+* Supports CSV/JSON parsing right out of the box.
+* Adding/removing languages through built-in functionality. (Allowing custom parsers)
 
 Credits:
 
-Created by: [[TabularElf|https://linktr.ee/TabularElf]]
+Created by: [[TabularElf|https://github.com/TabularElf]]
 
 Code adapted from `csv_to_grid` by [[JujuAdams|https://github.com/jujuadams]] for `lexicon_parse_csv`
