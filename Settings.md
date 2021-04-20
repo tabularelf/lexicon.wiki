@@ -34,4 +34,4 @@ Lexicon includes a couple settings located under `lexicon_settings`.
 ## LEXICON_GC_NEXT_TICK
 | Default Option| Purpose|
 | ------------- | ------------- |
-| 60| Mostly to prevent the cache system from running the garbage collector every frame, and instead once per second.|
+| 60| How many frames before it processes the garbage collector. Currently once per second.|
