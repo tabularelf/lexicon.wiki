@@ -17,10 +17,10 @@ Example:
 // Returns the specific string/pointer
 lexicon_text("text.introduction1");
 
-// Returns the specific string/pointer. Replacing a single entry with `%s`.
+// Returns the specific string/pointer. Replacing a single `%s`.
 lexicon_text("text.introduction1", current_time/1000);
 
-// Returns the specific string/pointer. Replacing two+ single entry with `%s`.
+// Returns the specific string/pointer. Replacing two+ `%s`.
 lexicon_text("text.introduction1", current_time/1000, "This was added in");
 ```
 
