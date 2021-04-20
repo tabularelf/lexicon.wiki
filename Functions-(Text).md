@@ -33,7 +33,7 @@ Returns: `string` or `text pointer`
 ```gml
 // Returns the specific string/pointer with array entries replacing the replace character.
 var _array = [current_time/1000, fps, fps_real];
-lexicon_text("text.introduction1", array);
+lexicon_text_array("text.introduction1", array);
 ```
 
 ### `lexicon_text_struct`
