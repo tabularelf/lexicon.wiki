@@ -5,6 +5,7 @@ As well as quickly swapping out specific variables/characters with anything you 
 ## What inspired you to make Lexicon?
 The fact that GameMaker doesn't support a native way to load & switch languages on the fly, which is very bothersome.
 And I wanted to be able to inject any kind of text wherever I wanted. So, Lexicon was born.
+This library is currently evolving. Any contribution (whether it's documentation or making Lexicon better) would be more the merrier!
 
 [[Read here|https://github.com/tabularelf/lexicon/wiki/Functions-(Text)]] to see how it works.
 
