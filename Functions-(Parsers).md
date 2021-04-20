@@ -47,8 +47,8 @@ Example:
 lexicon_parse_csv(csv_string); 
 
 // Parses a csv buffer
-lexicon_parse_csv(csv_buffer); 
+lexicon_parse_csv(csv_buffer, true); 
 
 // Parses a csv grid
-lexicon_parse_csv(csv_grid); 
+lexicon_parse_csv(csv_grid, false); 
 ```
