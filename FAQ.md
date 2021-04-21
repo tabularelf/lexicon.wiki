@@ -14,5 +14,7 @@ Either via [[Issues|https://github.com/tabularelf/lexicon/issues]], or you can d
 
 -[[My Discord Server|https://discord.gg/ThW5exp6r4]]
 
+-Any of the GameMaker Discord servers I'm in (just `@TabularElf`)
+
 ## Do you accept PRs?
 I do indeed. Feel free to contribute to the library!
