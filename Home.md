@@ -10,8 +10,7 @@ It supports the following:
 * Adding/removing languages through built-in functionality. (Allowing custom parsers)
 
 You're free to use and modify at your own will. Crediting is optional!
-
-This repo carries an [[MIT License|https://github.com/tabularelf/lexicon/blob/release/LICENSE]]!
+This library carries an [[MIT License|https://github.com/tabularelf/lexicon/blob/release/LICENSE]]!
 
 Credits:
 
