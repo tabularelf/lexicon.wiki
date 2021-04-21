@@ -16,5 +16,5 @@ Either via [[Issues|https://github.com/tabularelf/lexicon/issues]], or you can d
 
 -Any of the GameMaker Discord servers I'm in (just `@TabularElf`)
 
-## Do you accept PRs?
+## Do you accept PRs (Pull Request)?
 I do indeed. Feel free to contribute to the library!
