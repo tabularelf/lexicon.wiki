@@ -9,6 +9,8 @@ It supports the following:
 * Supports CSV/JSON parsing right out of the box.
 * Adding/removing languages through built-in functionality. (Allowing custom parsers)
 
+You're free to use and modify at your own will. Crediting is optional!
+
 Credits:
 
 Created by: [[TabularElf|https://github.com/TabularElf]]
