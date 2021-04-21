@@ -5,9 +5,9 @@
 ## Specifics
 [[FAQ|https://github.com/tabularelf/lexicon/wiki/FAQ]]
 
-[[Settings|https://github.com/tabularelf/lexicon/wiki/Settings]]
+[[Lexicon Settings|https://github.com/tabularelf/lexicon/wiki/Settings]]
 ***
-## Functions
+## Lexicon Functions
 
 [[General|https://github.com/tabularelf/lexicon/wiki/Functions-(General)]]
 
