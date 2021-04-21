@@ -20,4 +20,4 @@ Either via [[Issues|https://github.com/tabularelf/lexicon/issues]], or you can d
 Are your best places to contact me otherwise. 
 
 ## Do you accept PRs?
-I do indeed.
+I do indeed. Feel free to contribute to the library!
