@@ -15,7 +15,7 @@ Either via [[Issues|https://github.com/tabularelf/lexicon/issues]], or you can d
 
 -[[My Discord Server|https://discord.gg/ThW5exp6r4]]
 
-Are your best places to contact me otherwise. 
+Are your best places to contact me otherwise. If you're apart of one of the many few GameMaker Discord servers that I'm apart of, you may also @me on there.
 
 ## Do you accept PRs?
 I do indeed. Feel free to contribute to the library!
