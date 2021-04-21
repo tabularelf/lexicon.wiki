@@ -38,7 +38,7 @@ lexicon_text_array("text.introduction1", array);
 
 ### `lexicon_text_struct`
 
-A special variation of `lexicon_text`, that uses a struct. It doesn't use the replace characters, but rather follows a very unique format. 
+A special variation of `lexicon_text`, that uses a struct in its place. It doesn't use the replace characters, but rather follows a very unique format. 
 New to v1.1.0 of Lexicon. All replace characters are instead variable names. i.e. `{{variable_name}}`
 
 Returns: `string` or `text pointer`
