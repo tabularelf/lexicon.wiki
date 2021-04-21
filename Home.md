@@ -11,6 +11,8 @@ It supports the following:
 
 You're free to use and modify at your own will. Crediting is optional!
 
+This repo carries an [[MIT License|https://github.com/tabularelf/lexicon/blob/release/LICENSE]]!
+
 Credits:
 
 Created by: [[TabularElf|https://github.com/TabularElf]]
