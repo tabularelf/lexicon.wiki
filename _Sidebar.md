@@ -1,4 +1,4 @@
-### Navigation
+# Navigation
 
 [[Home|https://github.com/tabularelf/lexicon/wiki]]
 ***
