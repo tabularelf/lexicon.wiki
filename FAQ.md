@@ -15,8 +15,6 @@ Either via [[Issues|https://github.com/tabularelf/lexicon/issues]], or you can d
 
 -[[My Discord Server|https://discord.gg/ThW5exp6r4]]
 
--[[Juju's Kitchen Discord Server|https://discord.gg/8krYCqr]]
-
 Are your best places to contact me otherwise. 
 
 ## Do you accept PRs?
