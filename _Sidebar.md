@@ -1,9 +1,10 @@
 # Navigation
 
 [[Home|https://github.com/tabularelf/lexicon/wiki]]
+
+[[FAQ|https://github.com/tabularelf/lexicon/wiki/FAQ]]
 ***
 ## Misc
-[[FAQ|https://github.com/tabularelf/lexicon/wiki/FAQ]]
 
 [[Lexicon Settings|https://github.com/tabularelf/lexicon/wiki/Settings]]
 ***
