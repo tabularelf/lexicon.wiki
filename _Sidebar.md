@@ -1,7 +1,8 @@
-Sidebar
+## Menu
 
 [[Home|https://github.com/tabularelf/lexicon/wiki]]
 ***
+## Specifics
 [[FAQ|https://github.com/tabularelf/lexicon/wiki/FAQ]]
 
 [[Settings|https://github.com/tabularelf/lexicon/wiki/Settings]]
