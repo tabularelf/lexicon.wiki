@@ -2,7 +2,7 @@
 
 [[Home|https://github.com/tabularelf/lexicon/wiki]]
 ***
-## Specifics
+## Misc
 [[FAQ|https://github.com/tabularelf/lexicon/wiki/FAQ]]
 
 [[Lexicon Settings|https://github.com/tabularelf/lexicon/wiki/Settings]]
