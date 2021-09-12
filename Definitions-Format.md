@@ -61,7 +61,7 @@ But what if, you wanted more than one file to load, or have some special argumen
 		"files": [{
 			"filePath": "locale.csv",
 			"fileType": "csv",
-			"isAsync": true
+			"isAsync": true,
 			"arguments": [";", "'"]
 		}, 
 		{
