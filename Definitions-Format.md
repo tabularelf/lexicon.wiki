@@ -51,7 +51,7 @@ This of course, also allows csv loading.
 }
 ```
 
-But what if, you wanted more than one file to load, or have some special arguments needed. Say, asynchronous loading for example? Or defining the fallbackLocale? The definitions format also allows you to define that and more by doing:
+But what if, you wanted more than one file to load, or have some special arguments needed. Say, asynchronous loading for example? Or defining the fallbackLocale? Or loading in multiple files? The definitions format also allows you to define that and more by doing:
 
 ```json
 {
