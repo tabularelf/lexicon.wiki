@@ -10,7 +10,7 @@ And I wanted to be able to inject any kind of text wherever I wanted. So, Lexico
 
 ## I have a bug or have a question/feature request, where can I report it?
 
-Either via [[Issues|https://github.com/tabularelf/lexicon/issues]], or you can directly contact me on:
+Either via [[Issues|https://github.com/tabularelf/lexicon/issues]], or you can directly contact me on Discord via:
 
 -[[GameMaker Kitchen|https://discord.gg/8krYCqr]]
 
