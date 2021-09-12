@@ -17,4 +17,4 @@ Credits:
 
 Created by: [[TabularElf|https://github.com/TabularElf]]
 
-Code adapted from `csv_to_grid` by [[JujuAdams|https://github.com/jujuadams]] for `lexicon_parse_csv`
+Code adapted from `snap_from_csv` via SNAP by [[JujuAdams|https://github.com/jujuadams/snap]] for `lexicon_parse_csv`
