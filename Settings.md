@@ -1,6 +1,13 @@
 Lexicon includes a couple settings located under `lexicon_settings`.
 
 ### General
+## LEXICON_USE_FIRST_ENTRY_ADDED
+| Default Option| Purpose|
+| ------------- | ------------- |
+| false| Uses the first entry added automatically. |
+
+Basically when you use `lexicon_index_declare` or `lexicon_index_defitionins`, it'll use whatever language is specified first.
+
 ## LEXICON_DEBUG_WARNINGS
 | Default Option| Purpose|
 | ------------- | ------------- |
