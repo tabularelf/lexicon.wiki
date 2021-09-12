@@ -8,7 +8,7 @@ Lexicon includes a couple settings located under `lexicon_settings`.
 
 Basically when you use `lexicon_index_declare` or `lexicon_index_defitionins`, it'll use whatever language is specified first.
 
-## LEXICON_DEBUG_WARNINGS
+## LEXICON_DEBUG
 | Default Option| Purpose|
 | ------------- | ------------- |
 | false| Toggles whether debug messages will be printed to the console or not. |
