@@ -1,19 +1,15 @@
-### `lexicon_init`
-`lexicon_init([default_locale], [default_replace_chr])`
+### `lexicon_index_declare`
+`lexicon_index_declare(language, locale. [fallbackLocale])`
 
-Initalizes Lexicon system. Optionally allows to set the default locale, as well as the default replace character.
-Leaving it as `lexicon_init()` will use the OSes default language (as `os_get_language() + "-" + os_get_region()`)and the default replace character will be set as `%s`.
+This declares a new index entry to Lexicon. Lexicon will use these entries to switch and keep track of file/s for that one language/locale.
 
 Example:
 ```gml
-// Initalizes & sets the default locale to the OSes settings. And replace character to %s
-lexicon_init(); 
-
 // Initalizes & sets the default locale to "en-US". And replace character to %s.
-lexicon_init("en-US"); 
+lexicon_index_declare("English", "en-US"); 
 
 // Initalizes & sets the default locale to "en-US". And replace character to "$t".
-lexicon_init("en-US", "$t"); 
+lexicon_index_declare("English", "en-US", "en"); 
 ```
 
 ### `lexicon_set_replace_chr`
