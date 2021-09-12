@@ -9,7 +9,7 @@ It supports the following:
 * String caching. (for Substring replacement/s)
 * Supports CSV/JSON parsing right out of the box.
 * Synchronous or Asynchronous file loading (for all of the files
-* Definitions file. Allows setting up new languages/files all without touching the source code. (See https://github.com/tabularelf/lexicon/wiki/Functions-(General)#lexicon_index_definitions)
+* Definitions file. Allows setting up new languages/files all without touching the source code. See https://github.com/tabularelf/lexicon/wiki/Functions-(General)#lexicon_index_definitions
 
 You're free to use, modify and contribute at your own will. Crediting is optional!
 
