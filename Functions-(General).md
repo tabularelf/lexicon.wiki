@@ -1,4 +1,4 @@
-### lexicon_index_declare
+### `lexicon_index_declare`
 | Arguments| Datatype| Purpose |
 | ------------- | ------------- |------------- |
 | language | string| language name
@@ -35,7 +35,7 @@ Example:
 lexicon_index_fallback_locale_set("en", "en-AU");
 ```
 
-### lexicon_index_add_json
+### `lexicon_index_add_json`
 | Arguments| Datatype| Purpose |
 | ------------- | ------------- |------------- |
 | language/locale| string| language or locale name
@@ -59,7 +59,7 @@ lexicon_index_add_json("en-US", "English.json");
 lexicon_index_add_json("English", "English.json", true); 
 ```
 
-### lexicon_index_add_csv
+### `lexicon_index_add_csv`
 | Arguments| Datatype| Purpose |
 | ------------- | ------------- |------------- |
 | language/locale| string| language or locale name
@@ -94,7 +94,7 @@ lexicon_index_add_json("English", "locale.csv", true);
 lexicon_index_add_json("English", "locale.csv", true, ";", "'"); 
 ```
 
-### lexicon_index_definitions
+### `lexicon_index_definitions`
 | Arguments| Datatype| Purpose |
 | ------------- | ------------- |------------- |
 | file_name| string| file path to "definitions" json file.
