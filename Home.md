@@ -5,10 +5,10 @@ Lexicon is a localization system focused around on simplifying implementation of
 It supports the following:
 
 * Substring Replacement/s. (Replacing `%s` with `Hello World!`)
-* Substring Replacement/s via [[structs|https://github.com/tabularelf/lexicon/wiki/Functions-(Text)#lexicon_text_struct]]
+* Substring Replacement/s via [[structs|https://github.com/tabularelf/lexicon/wiki/Functions-(Text)#lexicon_text_struct]].
 * String caching. (for Substring replacement/s)
 * Supports CSV/JSON parsing right out of the box.
-* Synchronous or Asynchronous file loading (for all of the files
+* Synchronous or Asynchronous file loading for each individual file.
 * Definitions file. Allows setting up new languages/files all without touching the source code. See https://github.com/tabularelf/lexicon/wiki/Functions-(General)#lexicon_index_definitions
 
 You're free to use, modify and contribute at your own will. Crediting is optional!
