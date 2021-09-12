@@ -13,6 +13,7 @@ And I wanted to be able to inject any kind of text wherever I wanted. So, Lexico
 Either via [[Issues|https://github.com/tabularelf/lexicon/issues]], or you can directly contact me on:
 
 -[[GameMaker Kitchen|https://discord.gg/8krYCqr]]
+-[[My Server|https://discord.gg/ThW5exp6r4]]
 
 ## Do you accept PRs (Pull Request)?
 I do indeed. Feel free to contribute to the library!
