@@ -2,10 +2,11 @@
 `lexicon_index_declare(language, locale. [fallbackLocale])`
 
 This declares a new index entry to Lexicon. Lexicon will use these entries to switch and keep track of file/s for that one language/locale.
+You may optionally declare a Fallback Locale. This will be the locale that Lexicon will look for in the event that `lexicon_locale_set` has a somewhat incorrect argument.
 
 Example:
 ```gml
-// Initalizes & sets the default locale to "en-US". And replace character to %s.
+// Declares "English" and sets the locale to "en-US"
 lexicon_index_declare("English", "en-US"); 
 
 // Initalizes & sets the default locale to "en-US". And replace character to "$t".
