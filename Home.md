@@ -17,4 +17,4 @@ Credits:
 
 Created by: [[TabularElf|https://github.com/TabularElf]]
 
-Code adapted from `snap_from_csv` via [[SNAP|https://github.com/jujuadams/snap]]by [[JujuAdams|https://github.com/jujuadams]] for `lexicon_parse_csv`
+Code adapted from `snap_from_csv` via [[SNAP|https://github.com/jujuadams/snap]] by [[JujuAdams|https://github.com/jujuadams]] for `lexicon_parse_csv`
