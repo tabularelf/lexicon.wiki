@@ -117,7 +117,7 @@ This will get all of the locales/languages in a 2D array stored as:
 
 Example:
 ```gml
-// Stores the locales/languages in a temporary variable and draws all of the locales/languages on screen.
+// Stores the locales/languages in a temporary variable, loops and draws all of the locales/languages on screen.
 var _array = lexicon_languages_get_array();
 var _size = array_length(_array);
 var _i = 0;
