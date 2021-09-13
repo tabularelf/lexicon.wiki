@@ -123,5 +123,6 @@ var _size = array_length(_array);
 var _i = 0;
 repeat(_size) {
 	draw_text(32,32 + (32*_i), _array[0]);
+	++_i;
 }
 ```
