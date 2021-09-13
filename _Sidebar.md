@@ -7,6 +7,8 @@
 ## Misc
 
 [[Lexicon Settings|https://github.com/tabularelf/lexicon/wiki/Settings]]
+
+[[Definitions Format|https://github.com/tabularelf/lexicon/wiki/Definitions-Format]]
 ***
 ## Lexicon Functions
 
