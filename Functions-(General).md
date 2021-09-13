@@ -3,7 +3,7 @@
 | ------------- | ------------- |------------- |
 | language | string| language name
 | locale | string| locale of language
-| [fallbackLocale]| string| first part of the locale to look up in the event `locale` cannot be found. Defaults to undefined. (Lexicon will ignore)
+| [fallbackLocale]| string| (Default: Undefined. Will ignore.) First part of the locale to look up in the event `locale` cannot be found. 
 
 This declares a new index entry to Lexicon. Lexicon will use these entries to switch and keep track of file/s for that one language/locale.
 You may optionally declare a Fallback Locale. This will be the locale that Lexicon will look for in the event that `lexicon_locale_set` has a somewhat incorrect argument. 
