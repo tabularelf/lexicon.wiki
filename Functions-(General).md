@@ -165,3 +165,32 @@ Example:
 // Flush Cache
 lexicon_flush_cache();
 ```
+
+### `lexicon_flush_cache`
+| Arguments| Datatype| Purpose |
+| ------------- | ------------- |------------- |
+| None| |
+
+This will flush Lexicon's internal cache system for text pointers that have had their replacement characters replaced. 
+For `lexicon_text` and `lexicon_text_array`, this is controlled via this setting for when things get cached. https://github.com/tabularelf/lexicon/wiki/Settings#lexicon_cache_threshold
+
+`lexicon_text_struct` is always cached.
+
+Example:
+```gml
+// Flush Cache
+lexicon_flush_cache();
+```
+
+### `lexicon_async`
+| Arguments| Datatype| Purpose |
+| ------------- | ------------- |------------- |
+| None| |
+
+This is intended to be put in the Save/Load Asynchronous Event for Lexicon to process files that are declared as "Asynchronous".
+
+Example:
+```gml
+// Stored in the Save/Load Asynchronous Event.
+lexicon_async();
+```
