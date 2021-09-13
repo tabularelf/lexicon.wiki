@@ -165,3 +165,15 @@ Example:
 // Flush Cache
 lexicon_flush_cache();
 ```
+
+### `lexicon_async`
+| Arguments| Datatype| Purpose |
+| ------------- | ------------- |------------- |
+| None| |
+
+This is intended to be put in the Save/Load Asynchronous Event for Lexicon to process files that are declared as "Asynchronous".
+
+Example:
+```gml
+// Stored in the Save/Load Asynchronous Event.
+lexicon_async();
