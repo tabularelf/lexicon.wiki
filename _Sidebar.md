@@ -16,4 +16,4 @@
 
 [[lexicon_text|https://github.com/tabularelf/lexicon/wiki/Functions-(Text)]]
 
-[[Language/Entry|https://github.com/tabularelf/lexicon/wiki/Functions-(Language-Entry)]]
+[[Language/Locale|https://github.com/tabularelf/lexicon/wiki/Functions-(Language-Locale)]]
