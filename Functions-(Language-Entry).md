@@ -101,3 +101,27 @@ Example:
 // Sets "English" to the locale.
 lexicon_language_set("English");
 ```
+
+### `lexicon_languages_get_array`
+| Arguments| Datatype| Purpose |
+| ------------- | ------------- |------------- |
+| locale| string| The locale you want set.
+| None| |
+
+This will get all of the locales/languages in a 2D array stored as:
+
+```
+[0][0] = language;
+[0][1] = locale;
+```
+
+Example:
+```gml
+// Stores the locales/languages in a temporary variable and draws all of the locales/languages on screen.
+var _array = lexicon_languages_get_array();
+var _size = array_length(_array);
+var _i = 0;
+repeat(_size) {
+	draw_text(32,32 + (32*_i), _array[0]);
+}
+```
