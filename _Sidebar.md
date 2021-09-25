@@ -3,6 +3,8 @@
 [[Home|https://github.com/tabularelf/lexicon/wiki]]
 
 [[FAQ|https://github.com/tabularelf/lexicon/wiki/FAQ]]
+
+[[Quick Start|https://github.com/tabularelf/lexicon/wiki/Quick-Start]]
 ***
 ## Misc
 
