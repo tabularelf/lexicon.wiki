@@ -68,3 +68,10 @@ lexicon_index_definitions("definitions.json");
 // Set Language
 lexicon_language_set(Language Name);
 ```
+
+As for fetching text, you just need to do.
+```gml
+// For fetching text
+// i.e. lexicon_text("game_intro_text");
+var _text = lexicon_text("text.pointer");
+```
