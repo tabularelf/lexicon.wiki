@@ -48,11 +48,22 @@ lexicon_index_declare(Language Name, Locale);
 
 // To add JSON
 // i.e. lexicon_index_add_json("en-US", "english.json")
+// i.e. lexicon_index_add_json("English", "english.json")
 lexicon_index_add_json(Language Name/Locale, language.json);
 
 // To add CSV
-// i.e. lexicon_index_add_csv("en-US", "locale.csv")
+// i.e. lexicon_index_add_csv("en-US", "locale.csv");
+// i.e. lexicon_index_add_csv("English", "locale.csv");
 lexicon_index_add_json(Language Name/Locale, language.json);
+
+// Set Language
+lexicon_language_set(Language Name);
+```
+
+If you prefer to use the definitions file (See https://github.com/tabularelf/lexicon/wiki/Definitions-Format)
+
+```gml
+lexicon_index_definitions("definitions.json");
 
 // Set Language
 lexicon_language_set(Language Name);
