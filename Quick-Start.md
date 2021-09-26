@@ -54,7 +54,7 @@ lexicon_index_add_json(Language Name/Locale, language.json);
 // To add CSV
 // i.e. lexicon_index_add_csv("en-US", "locale.csv");
 // i.e. lexicon_index_add_csv("English", "locale.csv");
-lexicon_index_add_json(Language Name/Locale, myLanguages.csv);
+lexicon_index_add_csv(Language Name/Locale, myLanguages.csv);
 
 // Set Language
 lexicon_language_set(Language Name);
