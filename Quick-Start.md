@@ -60,6 +60,8 @@ lexicon_index_add_csv(Language Name/Locale, myLanguages.csv);
 lexicon_language_set(Language Name);
 ```
 
+A note on CSV files: CSV files **don't** add all languages to Lexicon. The languages/locales are used to help Lexicon verify what language it's searching for. If you plan on using CSV files, please add them to each language you are planning to choose. This is an option I'm willing to look into, but it's uncertain if and when I'll make that happen.
+
 If you prefer to use the definitions file (See https://github.com/tabularelf/lexicon/wiki/Definitions-Format)
 
 ```gml
