@@ -1,5 +1,5 @@
 Welcome to the lexicon wiki!
-# Lexicon v2.0.0
+# Lexicon v2.0.2
 
 Lexicon is a localization system focused around on simplifying implementation of adding translation to your GameMaker project!
 It supports the following:
